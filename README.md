@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working in Unikrew🧠<br>🤝 I’m looking for help on a project of blockchain called instPay😥<br>🌱 I’m currently learning Blockchain🧱🔗<br>💬 Ask me about React and React Native⚛️<br>⚡ Fun fact I love Football and GOT🐺⚽🐲
+⚡ Fun fact I love Football and GOT🐺⚽🐲
 
 
 ## 🌐 Socials:
