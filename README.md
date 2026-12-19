@@ -1,5 +1,25 @@
-# 💫 About Me:
-⚡ Fun fact I love Football and GOT🐺⚽🐲
+# Hi, I'm Haris Ali 👋
+
+Software Engineer | Applied AI | Computer Vision
+
+🎓 M.Sc. Intelligent Interactive Systems
+   Bielefeld University, Germany
+
+💼 Professional experience developing AI-powered
+   applications for banking and healthcare.
+
+🔭 Currently exploring:
+- Generative AI and RAG
+- Intelligent document processing
+- Python backend development
+- AI workflow automation
+- Computer vision
+
+🛠 Technologies:
+Master’s Student in Intelligent Interactive Systems @ Bielefeld University |  AI, Machine Learning & Data Insights | Python | FastAPI | Pydantic | LangChain |
+PaddleOCR | YOLO | PostgreSQL | Docker 
+
+📍 Bielefeld, Germany
 
 
 ## 🌐 Socials:
